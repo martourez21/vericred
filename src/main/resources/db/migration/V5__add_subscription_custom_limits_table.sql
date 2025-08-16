@@ -1,0 +1,7 @@
+-- CREATE TABLE subscription_custom_limits (
+--                                             subscription_id UUID NOT NULL,
+--                                             limit_name VARCHAR(100) NOT NULL,
+--                                             limit_value VARCHAR(255) NOT NULL,
+--                                             PRIMARY KEY (subscription_id, limit_name),
+--                                             FOREIGN KEY (subscription_id) REFERENCES subscriptions(id) ON DELETE CASCADE
+-- );
